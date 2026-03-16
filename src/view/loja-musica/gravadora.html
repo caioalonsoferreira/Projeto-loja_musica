@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Gravadoras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Gerenciamento de Gravadoras</h1>
+</header>
+
+<section class="container">
+
+    <!-- Criar gravadora -->
+    <section class="card">
+        <h3>Nova Gravadora</h3>
+
+        <form id="criar-gravadora">
+
+            <div class="campo">
+                <label for="nomeGravadora">Nome da Gravadora</label>
+                <input type="text" id="nomeGravadora" name="nomeGravadora" placeholder="Digite o nome">
+            </div>
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+    </section>
+
+
+    <!-- Editar gravadora -->
+    <section class="card">
+        <h3>Editar Gravadora</h3>
+
+        <form id="editar-gravadora">
+
+            <div class="campo">
+                <label for="idGravadora">ID da Gravadora</label>
+                <input type="text" id="idGravadora" name="idGravadora">
+            </div>
+
+            <div class="campo">
+                <label for="novoNomeGravadora">Novo Nome</label>
+                <input type="text" id="novoNomeGravadora" name="novoNomeGravadora">
+            </div>
+
+            <button type="submit">Atualizar</button>
+
+        </form>
+    </section>
+
+
+    <!-- Remover gravadora -->
+    <section class="card">
+        <h3>Remover Gravadora</h3>
+
+        <form id="remover-gravadora">
+
+            <div class="campo">
+                <label for="removerGravadoraId">ID da Gravadora</label>
+                <input type="text" id="removerGravadoraId" name="removerGravadoraId">
+            </div>
+
+            <button type="submit">Excluir</button>
+
+        </form>
+    </section>
+
+</section>
+
+
+<section class="acoes">
+
+    <a href="index.html" class="btn-voltar">Voltar ao menu</a>
+
+    <button id="btnListarGravadoras">Mostrar Gravadoras</button>
+
+</section>
+
+<section id="lista-gravadoras"></section>
+
+<script src="rendererGravadora.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Discos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Gerenciamento de Discos</h1>
+</header>
+
+<section class="container">
+
+    <!-- Cadastro -->
+    <section class="card">
+        <h3>Novo Disco</h3>
+
+        <form id="criar-disco">
+
+            <div class="campo">
+                <label for="nomeDisco">Nome do Disco</label>
+                <input type="text" id="nomeDisco" name="nomeDisco">
+            </div>
+
+            <div class="campo">
+                <label for="dataDisco">Data de Lançamento</label>
+                <input type="date" id="dataDisco" name="dataDisco">
+            </div>
+
+            <div class="campo">
+                <label for="gravadoraDisco">Gravadora</label>
+                <input type="text" id="gravadoraDisco" name="gravadoraDisco">
+            </div>
+
+            <button type="submit">Cadastrar</button>
+
+        </form>
+    </section>
+
+
+    <!-- Atualização -->
+    <section class="card">
+        <h3>Editar Disco</h3>
+
+        <form id="editar-disco">
+
+            <div class="campo">
+                <label for="idDisco">ID do Disco</label>
+                <input type="text" id="idDisco" name="idDisco">
+            </div>
+
+            <div class="campo">
+                <label for="novoNomeDisco">Novo Nome</label>
+                <input type="text" id="novoNomeDisco" name="novoNomeDisco">
+            </div>
+
+            <div class="campo">
+                <label for="novaDataDisco">Nova Data de Lançamento</label>
+                <input type="date" id="novaDataDisco" name="novaDataDisco">
+            </div>
+
+            <div class="campo">
+                <label for="novaGravadoraDisco">Nova Gravadora</label>
+                <input type="text" id="novaGravadoraDisco" name="novaGravadoraDisco">
+            </div>
+
+            <button type="submit">Atualizar</button>
+
+        </form>
+    </section>
+
+
+    <!-- Remoção -->
+    <section class="card">
+        <h3>Remover Disco</h3>
+
+        <form id="remover-disco">
+
+            <div class="campo">
+                <label for="removerDiscoId">ID do Disco</label>
+                <input type="text" id="removerDiscoId" name="removerDiscoId">
+            </div>
+
+            <button type="submit">Excluir</button>
+
+        </form>
+    </section>
+
+</section>
+
+
+<section class="acoes">
+
+    <a href="index.html" class="btn-voltar">Voltar ao menu</a>
+
+    <button id="btnListarDiscos">Mostrar Discos</button>
+
+</section>
+
+<section id="lista-discos"></section>
+
+<script src="rendererDisco.js"></script>
+
+</body>
+</html>

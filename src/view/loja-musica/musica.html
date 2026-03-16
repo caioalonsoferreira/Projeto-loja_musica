@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Músicas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Gerenciamento de Músicas</h1>
+</header>
+
+<section class="container">
+
+    <!-- Cadastro de música -->
+    <section class="card">
+        <h3>Nova Música</h3>
+
+        <form id="criar-musica">
+
+            <div class="campo">
+                <label for="nomeMusica">Nome da Música</label>
+                <input type="text" id="nomeMusica" name="nomeMusica">
+            </div>
+
+            <div class="campo">
+                <label for="duracaoMusica">Duração</label>
+                <input type="time" id="duracaoMusica" name="duracaoMusica">
+            </div>
+
+            <div class="campo">
+                <label for="dataMusica">Data de Lançamento</label>
+                <input type="date" id="dataMusica" name="dataMusica">
+            </div>
+
+            <div class="campo">
+                <label for="estiloMusica">Estilo</label>
+                <input type="text" id="estiloMusica" name="estiloMusica">
+            </div>
+
+            <button type="submit" onclick="window.location.href='musica-disco.html'">
+                Cadastrar
+            </button>
+
+        </form>
+    </section>
+
+
+    <!-- Editar música -->
+    <section class="card">
+        <h3>Editar Música</h3>
+
+        <form id="editar-musica">
+
+            <div class="campo">
+                <label for="idMusica">ID da Música</label>
+                <input type="text" id="idMusica" name="idMusica">
+            </div>
+
+            <div class="campo">
+                <label for="novoNomeMusica">Novo Nome</label>
+                <input type="text" id="novoNomeMusica" name="novoNomeMusica">
+            </div>
+
+            <div class="campo">
+                <label for="novaDuracaoMusica">Nova Duração</label>
+                <input type="time" id="novaDuracaoMusica" name="novaDuracaoMusica">
+            </div>
+
+            <div class="campo">
+                <label for="novaDataMusica">Nova Data de Lançamento</label>
+                <input type="date" id="novaDataMusica" name="novaDataMusica">
+            </div>
+
+            <div class="campo">
+                <label for="novoEstiloMusica">Novo Estilo</label>
+                <input type="text" id="novoEstiloMusica" name="novoEstiloMusica">
+            </div>
+
+            <button type="submit">Atualizar</button>
+
+        </form>
+    </section>
+
+
+    <!-- Remover música -->
+    <section class="card">
+        <h3>Remover Música</h3>
+
+        <form id="remover-musica">
+
+            <div class="campo">
+                <label for="removerMusicaId">ID da Música</label>
+                <input type="text" id="removerMusicaId" name="removerMusicaId">
+            </div>
+
+            <button type="submit">Excluir</button>
+
+        </form>
+    </section>
+
+</section>
+
+
+<section class="acoes">
+
+    <a href="index.html" class="btn-voltar">Voltar ao menu</a>
+
+    <button id="btnListarMusicas">Mostrar Músicas</button>
+
+</section>
+
+<section id="lista-musicas"></section>
+
+<script src="rendererMusica.js"></script>
+
+</body>
+</html>

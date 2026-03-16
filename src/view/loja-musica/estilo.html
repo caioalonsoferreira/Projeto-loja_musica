@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerenciamento de Estilos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Painel de Estilos</h1>
+</header>
+
+<section class="container">
+
+    <!-- Criar -->
+    <section class="card">
+        <h3>Novo Estilo</h3>
+
+        <form id="criar-estilo">
+            <div class="campo">
+                <label for="descricaoEstilo">Descrição do Estilo</label>
+                <input type="text" id="descricaoEstilo" name="descricaoEstilo" placeholder="Digite a descrição">
+            </div>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </section>
+
+
+    <!-- Atualizar -->
+    <section class="card">
+        <h3>Atualizar Estilo</h3>
+
+        <form id="editar-estilo">
+            <div class="campo">
+                <label for="idEstilo">Código do Estilo</label>
+                <input type="text" id="idEstilo" name="idEstilo">
+            </div>
+
+            <div class="campo">
+                <label for="descricaoNova">Nova Descrição</label>
+                <input type="text" id="descricaoNova" name="descricaoNova">
+            </div>
+
+            <button type="submit">Atualizar</button>
+        </form>
+    </section>
+
+
+    <!-- Deletar -->
+    <section class="card">
+        <h3>Remover Estilo</h3>
+
+        <form id="remover-estilo">
+            <div class="campo">
+                <label for="idRemover">ID do Estilo</label>
+                <input type="text" id="idRemover" name="idRemover">
+            </div>
+
+            <button type="submit">Remover</button>
+        </form>
+    </section>
+
+</section>
+
+
+<section class="acoes">
+    <a href="index.html" class="voltar">Voltar para início</a>
+
+    <button id="btnListarEstilos">Mostrar Estilos</button>
+</section>
+
+<section id="lista-estilos"></section>
+
+<script src="rendererEstilo.js"></script>
+
+</body>
+</html>

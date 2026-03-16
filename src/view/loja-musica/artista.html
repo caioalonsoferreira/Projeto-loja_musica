@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Painel de Artistas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Gerenciamento de Artistas</h1>
+</header>
+
+<section class="container">
+
+    <!-- Criar artista -->
+    <section class="card">
+        <h3>Novo Artista</h3>
+
+        <form id="criar-artista">
+            <div class="campo">
+                <label for="nomeArtista">Nome do Artista</label>
+                <input type="text" id="nomeArtista" name="nomeArtista" placeholder="Digite o nome">
+            </div>
+
+            <button type="submit">Cadastrar</button>
+        </form>
+    </section>
+
+
+    <!-- Atualizar artista -->
+    <section class="card">
+        <h3>Editar Artista</h3>
+
+        <form id="editar-artista">
+            <div class="campo">
+                <label for="artistaId">Código do Artista</label>
+                <input type="text" id="artistaId" name="artistaId">
+            </div>
+
+            <div class="campo">
+                <label for="novoNomeArtista">Novo Nome</label>
+                <input type="text" id="novoNomeArtista" name="novoNomeArtista">
+            </div>
+
+            <button type="submit">Atualizar</button>
+        </form>
+    </section>
+
+
+    <!-- Remover artista -->
+    <section class="card">
+        <h3>Remover Artista</h3>
+
+        <form id="remover-artista">
+            <div class="campo">
+                <label for="removerId">ID do Artista</label>
+                <input type="text" id="removerId" name="removerId">
+            </div>
+
+            <button type="submit">Remover</button>
+        </form>
+    </section>
+
+</section>
+
+
+<section class="acoes">
+    <a href="index.html" class="btn-voltar">Voltar ao menu</a>
+
+    <button id="btnListarArtistas">Exibir Artistas</button>
+</section>
+
+<section id="lista-artistas"></section>
+
+<script src="rendererArtista.js"></script>
+
+</body>
+</html>

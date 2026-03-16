@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Associação de Música e Disco</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>Relacionar Informações da Música</h1>
+</header>
+
+<section class="container">
+
+    <section class="card">
+
+        <h3>Consultar Discos</h3>
+        <button id="btnMostrarDiscos">Exibir Discos</button>
+
+        <div id="listaDiscos"></div>
+
+    </section>
+
+
+    <section class="card">
+
+        <h3>Consultar Artistas</h3>
+        <button id="btnMostrarArtistas">Exibir Artistas</button>
+
+        <div id="listaArtistas"></div>
+
+    </section>
+
+
+    <section class="card">
+
+        <h3>Vincular Informações</h3>
+
+        <form id="criar-vinculo">
+
+            <div class="campo">
+                <label for="idDisco">ID do Disco</label>
+                <input type="text" id="idDisco" name="idDisco">
+            </div>
+
+            <div class="campo">
+                <label for="idInterprete">ID do Intérprete</label>
+                <input type="text" id="idInterprete" name="idInterprete">
+            </div>
+
+            <div class="campo">
+                <label for="idCompositor">ID do Compositor</label>
+                <input type="text" id="idCompositor" name="idCompositor">
+            </div>
+
+            <button type="submit">Confirmar Vínculo</button>
+
+        </form>
+
+    </section>
+
+</section>
+
+<script src="rendererVinculos.js"></script>
+
+</body>
+</html>
